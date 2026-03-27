@@ -7,12 +7,12 @@ import com.webdev.service.PhotoService;
 import java.util.List;
 
 @RestController
-@RequestMapping("/api/photos")
+@RequestMapping("/api/category")
 @CrossOrigin("http://localhost:4200")
 
 public class PhotoController {
     @Autowired
-    PhotoService photoService;
+    private PhotoService photoService;
 
     @GetMapping
     public List<GetPhotoResponse> getAll() {

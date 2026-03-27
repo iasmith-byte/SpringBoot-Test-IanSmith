@@ -8,7 +8,6 @@ import java.util.List;
 
 @Mapper(componentModel = "spring")
 public interface PhotoMapper {
-
     List<GetPhotoResponse> toGetPhotoResponseList(List<Photo> photo);
 
 }
